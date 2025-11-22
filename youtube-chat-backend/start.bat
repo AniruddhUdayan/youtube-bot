@@ -1,0 +1,3 @@
+@echo off
+echo Starting YouTube RAG Backend...
+python run.py
